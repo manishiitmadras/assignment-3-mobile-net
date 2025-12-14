@@ -1,1 +1,6 @@
-# assignment-3-mobile-net
+1.All question code exist question wise.
+
+
+
+2.Inside each question follow the readme to run.
+
